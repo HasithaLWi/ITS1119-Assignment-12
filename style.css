@@ -38,6 +38,31 @@ body {
 
 }
 
+.target {
+    pointer-events: none;
+}
+
+.target-image {
+    pointer-events: none;
+}
+
+.hit-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 70%;
+    height: 70%;
+    border-radius: 50%;
+    background-color: red;
+    opacity: 0;
+    z-index: 10;
+}
+
+.target-container img {
+    height: 100%;
+    width: 100%;
+}
+
 
 .front-target {
     height: 10vw;
