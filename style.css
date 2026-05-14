@@ -417,7 +417,7 @@ body {
     padding: 10px 25px;
     z-index: 100;
     pointer-events: none;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, transparent 100%);
+    background: transparent;
 }
 
 .hud-left,
@@ -430,7 +430,7 @@ body {
 .hud-item {
     color: #fff;
     font-family: 'Segoe UI', sans-serif;
-    font-size: 1.1rem;
+    font-size: 24px;
     font-weight: 700;
     text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
     letter-spacing: 0.5px;
@@ -470,18 +470,18 @@ body {
 
 .menu-box h1 {
     font-family: 'Segoe UI', sans-serif;
-    font-size: 3rem;
+    font-size: 48px;
     margin-bottom: 14px;
 }
 
 .menu-subtitle {
-    font-size: 1.15rem;
+    font-size: 16px;
     color: #aaa;
     margin-bottom: 22px;
 }
 
 .menu-info {
-    font-size: 1.3rem;
+    font-size: 24px;
     margin-bottom: 10px;
     color: #ddd;
 }
@@ -493,7 +493,7 @@ body {
 
 .menu-hint {
     margin-top: 18px;
-    font-size: 0.85rem;
+    font-size: 14px;
     color: #888;
 }
 
@@ -509,7 +509,7 @@ body {
 .menu-btn {
     margin-top: 24px;
     padding: 14px 50px;
-    font-size: 1.2rem;
+    font-size: 20px;
     font-weight: 700;
     border: none;
     border-radius: 8px;

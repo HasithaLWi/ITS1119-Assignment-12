@@ -135,7 +135,9 @@ $(document).ready(function () {
 
         allTargets = $('.target').toArray();
         for (let i = allTargets.length - 1; i > 0; i--) {
+
             const j = Math.floor(Math.random() * (i + 1));
+
             [allTargets[i], allTargets[j]] = [allTargets[j], allTargets[i]];
         }
         $(allTargets).hide();
