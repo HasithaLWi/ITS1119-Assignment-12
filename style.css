@@ -8,13 +8,13 @@ body {
     overflow: hidden;
     height: 100%;
     width: 100%;
+    cursor: none;
 }
 
 .main-container {
     width: 100vw;
     height: 100vh;
 }
-
 
 .background-image {
     position: fixed;
@@ -26,6 +26,85 @@ body {
     display: block;
 }
 
+.player-control {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+    display: block;
+    pointer-events: none;
+}
+
+.crosshair {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.crosshair-top {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    width: 5px;
+    height: 50px;
+    background-color: red;
+}
+
+.crosshair-bottom {
+    position: absolute;
+    bottom: 48%;
+    left: 50%;
+    transform: translate(-50%, 100%);
+    width: 5px;
+    height: 50px;
+    background-color: red;
+}
+
+.crosshair-left {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(50%, -50%);
+    width: 50px;
+    height: 5px;
+    background-color: red;
+}
+
+.crosshair-right {
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 5px;
+    background-color: red;
+}
+
+.gun-image {
+    position: fixed;
+    top: 90%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gun-image img {
+    width: 50%;
+    transform: rotateX(15deg) rotateY(-15deg);
+}
 
 .target-container {
     display: block;
@@ -35,11 +114,6 @@ body {
     width: 100%;
     height: 100%;
     background-color: transparent;
-
-}
-
-.target {
-    pointer-events: none;
 }
 
 .target-image {
@@ -76,226 +150,378 @@ body {
     height: 4vw;
 }
 
-/* 1rem = 16px */
+
+.target {
+    position: fixed;
+    transform: translate(-50%, -50%);
+}
+
 
 .target-1 {
-    position: fixed;
     top: 67%;
     left: 70%;
-    transform: translate(-50%, -50%);
 }
 
 .target-2 {
-    position: fixed;
     top: 67%;
     left: 70%;
-    transform: translate(-50%, -50%);
 }
 
 .target-3 {
-    position: fixed;
     top: 55%;
     left: 58%;
-    transform: translate(-50%, -50%);
 }
 
 .target-4 {
-    position: fixed;
     top: 48%;
     left: 58%;
-    transform: translate(-50%, -50%);
     height: 18vw;
 }
 
 .target-5 {
-    position: fixed;
     top: 38%;
     left: 58%;
-    transform: translate(-50%, -50%);
-
 }
 
 .target-6 {
-    position: fixed;
     top: 38%;
     left: 20%;
-    transform: translate(-50%, -50%);
     height: 16vw;
-
 }
 
 .target-7 {
-    position: fixed;
     top: 18%;
     left: 10%;
-    transform: translate(-50%, -50%);
-
 }
 
 .target-8 {
-    position: fixed;
     top: 38%;
     left: 40%;
-    transform: translate(-50%, -50%);
-
 }
 
 .target-9 {
-    position: fixed;
     top: 28%;
     left: 40%;
-    transform: translate(-50%, -50%);
-
 }
 
 .target-10 {
-    position: fixed;
     top: 65%;
     left: 45%;
-    transform: translate(-50%, -50%);
     height: 12vw;
 }
 
 .target-11 {
-    position: fixed;
     top: 66%;
     left: 10%;
-    transform: translate(-50%, -50%);
 }
 
 .target-12 {
-    position: fixed;
     top: 56%;
     left: 30%;
-    transform: translate(-50%, -50%);
 }
 
 .target-13 {
-    position: fixed;
     top: 60%;
     left: 28%;
-    transform: translate(-50%, -50%);
     height: 10vw;
 }
 
 .target-14 {
-    position: fixed;
     top: 28%;
     left: 95%;
-    transform: translate(-50%, -50%);
 }
 
 .target-15 {
-    position: fixed;
     top: 12%;
     left: 80%;
-    transform: translate(-50%, -50%);
 }
 
 .target-16 {
-    position: fixed;
     top: 40%;
     left: 80%;
-    transform: translate(-50%, -50%);
 }
 
 .target-17 {
-    position: fixed;
     top: 28%;
     left: 75%;
-    transform: translate(-50%, -50%);
 }
 
 .target-18 {
-    position: fixed;
     top: 18%;
     left: 50%;
-    transform: translate(-50%, -50%);
 }
 
 .target-19 {
-    position: fixed;
     top: 60%;
     left: 85%;
-    transform: translate(-50%, -50%);
 }
 
 .target-20 {
-    position: fixed;
     top: 65%;
     left: 10%;
-    transform: translate(-50%, -50%);
 }
 
 .target-21 {
-    position: fixed;
     top: 60%;
     left: 40%;
-    transform: translate(-50%, -50%);
 }
 
 .target-22 {
-    position: fixed;
     top: 40%;
     left: 10%;
-    transform: translate(-50%, -50%);
     height: 12vw;
 }
 
 .target-23 {
-    position: fixed;
     top: 66%;
     left: 80%;
-    transform: translate(-50%, -50%);
     height: 14vw;
 }
 
 .target-24 {
-    position: fixed;
     top: 18%;
     left: 68%;
-    transform: translate(-50%, -50%);
 }
 
 .target-25 {
-    position: fixed;
     top: 20%;
     left: 68%;
-    transform: translate(-50%, -50%);
     height: 12vw;
 }
 
 .target-26 {
-    position: fixed;
     top: 28%;
     left: 95%;
-    transform: translate(-50%, -50%);
 }
 
 .target-27 {
-    position: fixed;
     top: 12%;
     left: 80%;
-    transform: translate(-50%, -50%);
 }
 
 .target-28 {
-    position: fixed;
     top: 40%;
     left: 80%;
-    transform: translate(-50%, -50%);
 }
 
 .target-29 {
-    position: fixed;
     top: 28%;
     left: 75%;
-    transform: translate(-50%, -50%);
 }
 
 .target-30 {
-    position: fixed;
     top: 65%;
     left: 85%;
-    transform: translate(-50%, -50%);
+}
+
+
+.target-10 .hit-box,
+.target-20 .hit-box,
+.target-30 .hit-box {
+    height: 80%;
+    width: 90%;
+    transform: translate(10%, 5%);
+}
+
+
+.target-1 .hit-box,
+.target-11 .hit-box,
+.target-21 .hit-box {
+    height: 80%;
+    width: 75%;
+    transform: translate(20%, 8%);
+}
+
+
+.target-2 .hit-box,
+.target-12 .hit-box,
+.target-22 .hit-box {
+    height: 80%;
+    width: 90%;
+    transform: translate(5%, 5%);
+}
+
+
+.target-3 .hit-box,
+.target-13 .hit-box,
+.target-23 .hit-box {
+    height: 70%;
+    width: 60%;
+    transform: translate(35%, 22%);
+}
+
+
+.target-4 .hit-box,
+.target-14 .hit-box,
+.target-24 .hit-box {
+    height: 60%;
+    width: 65%;
+    transform: translate(28%, 30%);
+}
+
+
+.target-5 .hit-box,
+.target-15 .hit-box,
+.target-25 .hit-box {
+    height: 60%;
+    width: 50%;
+    transform: translate(54%, 30%);
+}
+
+
+.target-6 .hit-box,
+.target-16 .hit-box,
+.target-26 .hit-box {
+    height: 80%;
+    width: 75%;
+    transform: translate(20%, 8%);
+}
+
+
+.target-7 .hit-box,
+.target-17 .hit-box,
+.target-27 .hit-box {
+    height: 60%;
+    width: 90%;
+    transform: translate(2%, 40%);
+}
+
+
+.target-8 .hit-box,
+.target-18 .hit-box,
+.target-28 .hit-box {
+    height: 80%;
+    width: 90%;
+    transform: translate(2%, 18%);
+}
+
+
+.target-9 .hit-box,
+.target-19 .hit-box,
+.target-29 .hit-box {
+    height: 80%;
+    width: 75%;
+    transform: translate(20%, 8%);
+}
+
+
+
+.hud {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    z-index: 100;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, transparent 100%);
+}
+
+.hud-left,
+.hud-center,
+.hud-right {
+    display: flex;
+    gap: 20px;
+}
+
+.hud-item {
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+    letter-spacing: 0.5px;
+}
+
+.hud-item span {
+    color: #ffcc00;
+}
+
+
+
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: default;
+}
+
+.menu-box {
+    background: rgba(30, 30, 50, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 50px 80px;
+    text-align: center;
+    color: #fff;
+    min-width: 420px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.menu-box h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 14px;
+}
+
+.menu-subtitle {
+    font-size: 1.15rem;
+    color: #aaa;
+    margin-bottom: 22px;
+}
+
+.menu-info {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.menu-info span {
+    color: #ffcc00;
+    font-weight: 700;
+}
+
+.menu-hint {
+    margin-top: 18px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.menu-hint kbd {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: inherit;
+    color: #ccc;
+}
+
+.menu-btn {
+    margin-top: 24px;
+    padding: 14px 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ff4444, #cc0000);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(255, 68, 68, 0.5);
 }
